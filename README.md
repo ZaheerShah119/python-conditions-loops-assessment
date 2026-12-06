@@ -1,193 +1,252 @@
 # Python Conditions and Loops Assessment
 
-## 1. Project Overview
+\<div align="center">
 
-This project is developed as part of the Python Conditions and Loops Assessment.
 
-It contains two separate Python programs that demonstrate conditional statements, loops, input validation, counters, accumulators, and arithmetic operations.
 
-## 2. Programs Description
+\
 
-### Task 1: Student Scholarship Eligibility System
 
-This program evaluates university scholarship eligibility based on:
+**A Python programming project demonstrating conditional statements, loops, input validation, calculations, and reporting.**
 
-- Student name
-- Marks percentage
-- Attendance percentage
-- Monthly family income
+\</div>
 
-**Eligibility Criteria:**
-- Minimum marks: 80%
-- Minimum attendance: 85%
-- Maximum monthly family income: Rs. 50,000
+---
 
-**Scholarship Types:**
-- 90% or above: Full Scholarship
-- 80% to below 90%: Partial Scholarship
+## 01. Project Overview
 
-The program also displays exact reasons when a student is not eligible.
+This project is developed as part of the **PSEB Python Conditions and Loops Assessment**.
 
-### Task 2: Smart Pharmacy Inventory and Sales System
+It contains two independent Python programs based on practical scenarios:
 
-This program manages pharmacy medicine sales and inventory.
+| Program                                   | Main Topic             |
+| ----------------------------------------- | ---------------------- |
+| Student Scholarship Eligibility System    | Conditional Statements |
+| Smart Pharmacy Inventory and Sales System | Loops and Accumulators |
 
-**Features:**
-- Processes multiple medicines.
-- Checks available stock.
-- Calculates sales amount.
-- Calculates remaining stock.
-- Displays low-stock warnings.
-- Calculates total daily revenue.
+The programs demonstrate fundamental Python programming skills through user input, decision-making, calculations, validation, and reports.
+
+## 02. Project Objectives
+
+- Understand conditional statements: `if`, `elif`, and `else`.
+- Implement `for` loops and `range()`.
+- Validate user input and handle invalid values.
+- Perform calculations using arithmetic operators.
+- Apply counters and accumulators.
+- Write readable and structured Python code.
+
+## 03. Programs Description
+
+### 3.1 Student Scholarship Eligibility System
+
+\<details>
+\<summary>\<strong>View program details\</strong>\</summary>
+
+This program evaluates university scholarship eligibility based on student marks, attendance, and monthly family income.
+
+**Eligibility Criteria**
+
+| Requirement           |  Minimum / Maximum |
+| --------------------- | -----------------: |
+| Marks                 |        80% minimum |
+| Attendance            |        85% minimum |
+| Monthly Family Income | Rs. 50,000 maximum |
+
+**Scholarship Categories**
+
+| Category            | Conditions                                                    |
+| ------------------- | ------------------------------------------------------------- |
+| Full Scholarship    | Marks 90% or above and all eligibility criteria satisfied     |
+| Partial Scholarship | Marks 80% to below 90% and all eligibility criteria satisfied |
+| Not Eligible        | One or more eligibility criteria not satisfied                |
+
+**Input Validation**
+
+- Student name must not be empty.
+- Marks must be between 0 and 100.
+- Attendance must be between 0 and 100.
+- Income must not be negative.
+
+The program displays a complete scholarship evaluation report and explains the reasons for ineligibility.
+
+\</details>
+
+### 3.2 Smart Pharmacy Inventory and Sales System
+
+\<details> \<summary>\<strong>View program details\</strong>\</summary>
+
+This program processes multiple medicines and calculates daily pharmacy sales.
+
+**Main Features**
+
+- Accepts the number of medicines to process.
+- Uses a `for` loop to process each medicine.
+- Takes medicine name, stock, price per unit, and quantity sold.
+- Checks that the sold quantity is available in stock.
+- Calculates sale amount and remaining stock.
+- Displays a warning when remaining stock is below 10.
+- Uses an accumulator to calculate total revenue.
 - Counts medicines requiring restocking.
+- Displays a final sales and inventory report.
 
-## 3. Python Concepts Used
+\</details>
 
-The following Python concepts are used:
+## 04. Python Concepts Used
 
-- Variables and constants
-- input() and print()
-- if, elif and else statements
-- for loops and range()
-- while loops for input validation
-- try and except
-- Lists
-- Arithmetic operators
-- Counters
-- Accumulators
-- Type conversion
-- String methods
-- continue statement
+| Concept              | Purpose                                |
+| -------------------- | -------------------------------------- |
+| Variables            | Store student and medicine information |
+| Constants            | Define scholarship criteria            |
+| `input()`            | Accept user information                |
+| `print()`            | Display reports                        |
+| `if`, `elif`, `else` | Apply decision-making conditions       |
+| `for` loop           | Process multiple medicines             |
+| `range()`            | Control loop iterations                |
+| Lists                | Store ineligibility reasons            |
+| Arithmetic Operators | Calculate revenue and remaining stock  |
+| Counters             | Track processed and restock medicines  |
+| Accumulators         | Calculate total revenue                |
+| `try` and `except`   | Handle invalid numeric input           |
+| `continue`           | Skip invalid medicine entries          |
+| Type Conversion      | Convert input into numeric values      |
 
-## 4. Project Structure
+## 05. Project Structure
 
 ```text
 python-conditions-loops-assessment/
-|
-|-- student_scholarship_system.py
-|-- pharmacy_inventory_system.py
-|-- README.md
+│
+├── student_scholarship_system.py
+├── pharmacy_inventory_system.py
+└── README.md
 ```
 
-## 5. How to Run the Programs
+## 06. Requirements and Installation
 
-**Requirements:**
-- Python 3.11 or above
+**Requirements**
+
+- Python 3.11 or later
 - Visual Studio Code (recommended)
+- Command Prompt or Terminal
 
-Open the project folder in VS Code.
+**Step 1 — Clone Repository**
 
-Open the terminal and run:
+```bash
+git clone https://github.com/ZaheerShah119/python-conditions-loops-assessment.git
+```
 
-### Run Task 1
+**Step 2 — Open Project Folder**
+
+```bash
+cd python-conditions-loops-assessment
+```
+
+**Step 3 — Run Scholarship Program**
 
 ```bash
 python student_scholarship_system.py
 ```
 
-### Run Task 2
+**Step 4 — Run Pharmacy Program**
 
 ```bash
 python pharmacy_inventory_system.py
 ```
 
-## 6. Sample Input and Output
+Both programs run independently.
 
-### Task 1: Scholarship System
+## 07. Sample Input and Output
 
-**Sample Input:**
+### Scholarship System
+
+**Sample Input**
 
 ```text
 Student Name: Ali
-Marks: 82
-Attendance: 85
-Monthly Income: 45000
+Marks Percentage: 82
+Attendance Percentage: 85
+Monthly Family Income: 45000
 ```
 
-**Actual Output:**
+**Expected Result**
 
 ```text
-SCHOLARSHIP EVALUATION REPORT
-Student Name: Ali
-Marks: 82.0 %
-Attendance: 85.0 %
-Monthly Income: Rs. 45000.0
-Eligibility: Eligible
-Scholarship: Partial Scholarship
+Scholarship Status: Eligible
+Scholarship Category: Partial Scholarship
 ```
 
-### Task 2: Pharmacy System
+### Pharmacy System
 
-**Sample Input:**
+**Sample Input**
 
-```text
-How many medicines to process? 2
+| Medicine | Stock | Price per Unit | Quantity Sold |
+| -------- | ----: | -------------: | ------------: |
+| Panadol  |    50 |         Rs. 20 |            15 |
+| Calpol   |    12 |        Rs. 100 |             5 |
 
-Medicine Name: Panadol
-Available Stock: 50
-Price Per Unit: 20
-Quantity Sold: 15
+**Expected Calculations**
 
-Medicine Name: Calpol
-Available Stock: 12
-Price Per Unit: 100
-Quantity Sold: 5
-```
+| Medicine | Sale Amount | Remaining Stock |
+| -------- | ----------: | --------------: |
+| Panadol  |     Rs. 300 |              35 |
+| Calpol   |     Rs. 500 |               7 |
 
-**Actual Output:**
+**Expected Final Report**
 
-```text
-Medicines Processed: 2
-Total Revenue: Rs. 800.0
-Medicines Needing Restock: 1
-```
+| Report Item               |  Result |
+| ------------------------- | ------: |
+| Medicines Processed       |       2 |
+| Total Revenue             | Rs. 800 |
+| Medicines Needing Restock |       1 |
 
-## 7. Unit Cases and Test Cases
+Calpol requires restocking because its remaining stock is below 10.
 
-### Task 1: Scholarship System
+## 08. Test Cases and Test Results
 
-| Test | Marks | Attendance | Income | Expected Result |
-|---|---:|---:|---:|---|
-| 1 | 95 | 90 | 40000 | Full Scholarship |
-| 2 | 85 | 90 | 45000 | Partial Scholarship |
-| 3 | 75 | 90 | 40000 | Not Eligible |
-| 4 | 95 | 80 | 40000 | Not Eligible |
-| 5 | 95 | 90 | 60000 | Not Eligible |
-| 6 | 75 | 80 | 60000 | Three rejection reasons |
+### 8.1 Scholarship Test Cases
 
-### Task 2: Pharmacy System
+| Test | Marks | Attendance |     Income | Expected Result     |
+| ---- | ----: | ---------: | ---------: | ------------------- |
+| 1    |   95% |        90% | Rs. 40,000 | Full Scholarship    |
+| 2    |   82% |        85% | Rs. 45,000 | Partial Scholarship |
+| 3    |   75% |        90% | Rs. 40,000 | Not Eligible        |
+| 4    |   90% |        80% | Rs. 40,000 | Not Eligible        |
+| 5    |   90% |        90% | Rs. 60,000 | Not Eligible        |
 
-| Test | Stock | Price | Sold | Expected Result |
-|---|---:|---:|---:|---|
-| 1 | 50 | 20 | 15 | Remaining stock 35 |
-| 2 | 12 | 100 | 5 | Low-stock warning |
-| 3 | 5 | 50 | 5 | Low-stock warning |
-| 4 | 20 | 10 | 25 | Invalid sale rejected |
-| 5 | 30 | 10 | 0 | Sale amount Rs. 0 |
+### 8.2 Pharmacy Test Cases
 
-### Actual Test Results
+| Test | Stock |   Price | Sold | Expected Result     |
+| ---- | ----: | ------: | ---: | ------------------- |
+| 1    |    50 |  Rs. 20 |   15 | Remaining stock: 35 |
+| 2    |    12 | Rs. 100 |    5 | Low-stock warning   |
+| 3    |    10 |  Rs. 50 |   10 | Remaining stock: 0  |
+| 4    |    20 |  Rs. 30 |   25 | Invalid quantity    |
 
-| Test Case | Expected Result | Actual Result | Status |
-|---|---|---|---|
-| Task 1 - Test 1 | Full Scholarship | Partial Scholarship (82% marks) | Passed |
-| Task 1 - Boundary Test | Partial Scholarship | Partial Scholarship (82% marks, 85% attendance) | Passed |
-| Task 2 - Test 1 | Sale Rs. 300, stock 35 | Sale Rs. 300, stock 35 | Passed |
-| Task 2 - Test 2 | Low-stock warning | Low-stock warning, stock 7 | Passed |
-| Task 2 - Revenue Test | Total Rs. 800 | Total Rs. 800 | Passed |
+### 8.3 Recorded Execution Results
 
-**Note:** Other listed test cases are additional test scenarios and should be executed before marking them as passed.
+| Program     | Test Input           | Actual Result              | Status |
+| ----------- | -------------------- | -------------------------- | ------ |
+| Scholarship | 82%, 85%, Rs. 45,000 | Partial Scholarship        | Passed |
+| Pharmacy    | Panadol and Calpol   | Rs. 800 revenue; 1 restock | Passed |
 
-## 8. Author Details
+*Only the recorded execution tests above are marked as Passed. Other test cases are provided for additional testing.*
 
-- **Name:** Zaheer Shah
-- **GitHub Username:** ZaheerShah119
-- **Email:** syedzaheershah2026@gmail.com
-- **GitHub Repository:** https://github.com/ZaheerShah119/python-conditions-loops-assessment
+## 09. Author Details
 
-## 9. Conclusion
+| Detail          | Information                                                                                   |
+| --------------- | --------------------------------------------------------------------------------------------- |
+| Name            | Zaheer Shah                                                                                   |
+| GitHub Username | ZaheerShah119                                                                                 |
+| Email           | [syedzaheershah2026@gmail.com](mailto\:syedzaheershah2026@gmail.com)                          |
+| Repository      | [View GitHub Repository](https://github.com/ZaheerShah119/python-conditions-loops-assessment) |
 
-This project demonstrates the practical use of Python conditional statements and loops through two real-world applications.
+---
 
-The Student Scholarship Eligibility System evaluates student eligibility, while the Smart Pharmacy Inventory and Sales System processes medicine sales, manages stock, and calculates daily revenue.
+\<div align="center">
 
-Both programs were developed using Python 3.11 and tested in Visual Studio Code.
+**PSEB Python Conditions and Loops Assessment**
+
+*Developed using Python 3.11*
+
+
+
+\</div>
