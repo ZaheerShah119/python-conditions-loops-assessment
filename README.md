@@ -4,13 +4,15 @@
 
 This project is developed as part of the Python Conditions and Loops Assessment.
 
-It contains two separate Python programs that demonstrate conditional statements, loops, input validation, counters, accumulators, and arithmetic operations.
+It consists of two independent Python applications that demonstrate the practical use of conditional statements, loops, input validation, arithmetic operations, counters, and accumulators.
+
+The project focuses on solving real-world problems through simple, structured, and user-friendly Python programs.
 
 ## 2. Programs Description
 
 ### Task 1: Student Scholarship Eligibility System
 
-This program evaluates university scholarship eligibility based on:
+The Student Scholarship Eligibility System evaluates a student's eligibility for a university scholarship based on four inputs:
 
 - Student name
 - Marks percentage
@@ -25,38 +27,49 @@ This program evaluates university scholarship eligibility based on:
 | Minimum Attendance | 85% |
 | Maximum Monthly Family Income | Rs. 50,000 |
 
-**Scholarship Types**
+**Scholarship Categories**
 
-| Marks Percentage | Scholarship |
+| Marks Percentage | Scholarship Type |
 |---|---|
 | 90% or above | Full Scholarship |
 | 80% to below 90% | Partial Scholarship |
 
-The program validates user input and displays the exact reasons when a student is not eligible. It also prints a complete scholarship evaluation report.
+**Main Features**
+
+- Accepts student information from the user.
+- Validates marks and attendance between 0 and 100.
+- Ensures monthly family income is not negative.
+- Checks all scholarship eligibility conditions.
+- Displays specific reasons when a student is not eligible.
+- Generates a complete scholarship evaluation report.
 
 ### Task 2: Smart Pharmacy Inventory and Sales System
 
-This program manages pharmacy medicine sales and inventory.
+The Smart Pharmacy Inventory and Sales System manages medicine sales and monitors remaining inventory.
 
-**Features**
+**Main Features**
 
 - Processes multiple medicines using a `for` loop.
-- Checks available medicine stock.
-- Calculates the sale amount.
-- Calculates remaining stock.
+- Accepts medicine name, available stock, unit price, and quantity sold.
+- Validates medicine stock, price, and sales quantity.
+- Prevents selling more medicines than available stock.
+- Calculates individual medicine sale amounts.
+- Calculates remaining stock after each sale.
 - Displays a low-stock warning when remaining stock is below 10.
 - Calculates total daily revenue using an accumulator.
 - Counts medicines requiring restocking.
-- Prints a final pharmacy report.
+- Generates a final pharmacy sales report.
 
 ## 3. Python Concepts Used
 
+The following Python concepts are used in the project:
+
 - Variables and constants
-- `input()` and `print()`
+- `input()` and `print()` functions
 - `if`, `elif`, and `else` statements
 - `for` loops and `range()`
 - Input validation
-- `try` and `except`
+- `try` and `except` exception handling
 - Lists
 - Arithmetic operators
 - Counters
@@ -74,24 +87,29 @@ python-conditions-loops-assessment/
 |-- README.md
 ```
 
-## 5. How to Run the Programs
+Each Python file represents a separate assessment task, while the README file provides project documentation, execution instructions, and testing details.
+
+## 5. Requirements and Execution
 
 **Requirements**
 
 - Python 3.11 or above
 - Visual Studio Code (recommended)
 
-Open the project folder in VS Code.
+**Steps to Run**
 
-Open the terminal and run the following commands.
+1. Download or clone the project repository.
+2. Open the project folder in Visual Studio Code.
+3. Open the integrated terminal.
+4. Run the required Python program.
 
-**Run Task 1**
+**Run Task 1:**
 
 ```bash
 python student_scholarship_system.py
 ```
 
-**Run Task 2**
+**Run Task 2:**
 
 ```bash
 python pharmacy_inventory_system.py
@@ -99,7 +117,7 @@ python pharmacy_inventory_system.py
 
 ## 6. Sample Input and Output
 
-### Task 1: Scholarship System
+### Task 1: Student Scholarship Eligibility System
 
 **Sample Input**
 
@@ -122,7 +140,9 @@ Eligibility: Eligible
 Scholarship: Partial Scholarship
 ```
 
-### Task 2: Pharmacy System
+**Result:** The student qualifies for a Partial Scholarship.
+
+### Task 2: Smart Pharmacy Inventory and Sales System
 
 **Sample Input**
 
@@ -140,7 +160,7 @@ Price Per Unit: 100
 Quantity Sold: 5
 ```
 
-**Actual Output**
+**Actual Final Report**
 
 ```text
 Medicines Processed: 2
@@ -148,39 +168,49 @@ Total Revenue: Rs. 800.0
 Medicines Needing Restock: 1
 ```
 
-## 7. Unit Cases and Test Cases with Test Results
+**Calculation**
 
-### Task 1: Scholarship System
+- Panadol: 15 × 20 = Rs. 300
+- Calpol: 5 × 100 = Rs. 500
+- Total Revenue: Rs. 800
+- Calpol Remaining Stock: 7 (Low Stock)
+
+## 7. Unit Testing and Test Cases
+
+Both programs are designed to handle normal inputs, boundary values, and invalid inputs.
+
+### Task 1: Scholarship System Test Cases
 
 | Test | Marks | Attendance | Income | Expected Result |
 |---|---:|---:|---:|---|
 | 1 | 95 | 90 | 40000 | Full Scholarship |
 | 2 | 85 | 90 | 45000 | Partial Scholarship |
-| 3 | 75 | 90 | 40000 | Not Eligible |
-| 4 | 95 | 80 | 40000 | Not Eligible |
-| 5 | 95 | 90 | 60000 | Not Eligible |
-| 6 | 75 | 80 | 60000 | Three rejection reasons |
+| 3 | 75 | 90 | 40000 | Not Eligible: Marks |
+| 4 | 95 | 80 | 40000 | Not Eligible: Attendance |
+| 5 | 95 | 90 | 60000 | Not Eligible: Income |
+| 6 | 75 | 80 | 60000 | Not Eligible: All Three Conditions |
+| 7 | 80 | 85 | 50000 | Partial Scholarship |
 
-### Task 2: Pharmacy System
+### Task 2: Pharmacy System Test Cases
 
-| Test | Stock | Price | Sold | Expected Result |
+| Test | Stock | Price | Quantity Sold | Expected Result |
 |---|---:|---:|---:|---|
-| 1 | 50 | 20 | 15 | Remaining stock 35 |
-| 2 | 12 | 100 | 5 | Low-stock warning |
-| 3 | 5 | 50 | 5 | Low-stock warning |
-| 4 | 20 | 10 | 25 | Invalid sale rejected |
-| 5 | 30 | 10 | 0 | Sale amount Rs. 0 |
+| 8 | 50 | 20 | 15 | Sale Rs. 300, Remaining Stock 35 |
+| 9 | 12 | 100 | 5 | Sale Rs. 500, Low Stock Warning |
+| 10 | 20 | 10 | 25 | Invalid Sale Rejected |
 
 ### Actual Test Results
+
+The following tests have already been executed successfully:
 
 | Test Case | Expected Result | Actual Result | Status |
 |---|---|---|---|
 | Task 1 - Sample Test | Partial Scholarship | Partial Scholarship (82% marks) | Passed |
-| Task 2 - Test 1 | Sale Rs. 300, stock 35 | Sale Rs. 300, stock 35 | Passed |
-| Task 2 - Test 2 | Low-stock warning | Low-stock warning, stock 7 | Passed |
-| Task 2 - Revenue Test | Total Rs. 800 | Total Rs. 800 | Passed |
+| Task 2 - Sales Test | Sale Rs. 300, Stock 35 | Sale Rs. 300, Stock 35 | Passed |
+| Task 2 - Low Stock Test | Low Stock Warning | Low Stock Warning, Stock 7 | Passed |
+| Task 2 - Revenue Test | Total Revenue Rs. 800 | Total Revenue Rs. 800 | Passed |
 
-**Note:** Other listed test cases are additional test scenarios and should be executed before marking them as passed.
+**Testing Note:** The remaining test scenarios are included in the test plan and must be executed before their results can be marked as Passed.
 
 ## 8. Author Details
 
@@ -191,8 +221,8 @@ Medicines Needing Restock: 1
 
 ## 9. Conclusion
 
-This project demonstrates the practical use of Python conditional statements and loops through two real-world applications.
+This project demonstrates the practical implementation of Python conditional statements and loops through two real-world applications.
 
-The Student Scholarship Eligibility System evaluates student eligibility, while the Smart Pharmacy Inventory and Sales System processes medicine sales, manages stock, and calculates daily revenue.
+The Student Scholarship Eligibility System evaluates student scholarship eligibility using multiple conditions, while the Smart Pharmacy Inventory and Sales System processes medicine sales, calculates revenue, and monitors inventory levels.
 
-Both programs were developed using Python 3.11 and tested in Visual Studio Code.
+Both programs are developed as separate Python applications using Python 3.11. The project demonstrates fundamental programming concepts, input validation, logical decision-making, and practical problem-solving.
