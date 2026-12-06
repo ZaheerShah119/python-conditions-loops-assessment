@@ -4,15 +4,15 @@
 
 This project is developed as part of the Python Conditions and Loops Assessment.
 
-It consists of two independent Python applications that demonstrate the practical use of conditional statements, loops, input validation, arithmetic operations, counters, and accumulators.
+It consists of two independent Python applications designed to demonstrate the practical implementation of fundamental Python programming concepts, including conditional statements, loops, input validation, arithmetic operations, counters, and accumulators.
 
-The project focuses on solving real-world problems through simple, structured, and user-friendly Python programs.
+The project focuses on solving real-world problems through structured, reliable, and user-friendly programs.
 
 ## 2. Programs Description
 
 ### Task 1: Student Scholarship Eligibility System
 
-The Student Scholarship Eligibility System evaluates a student's eligibility for a university scholarship based on four inputs:
+This program evaluates university scholarship eligibility using the following information:
 
 - Student name
 - Marks percentage
@@ -36,44 +36,42 @@ The Student Scholarship Eligibility System evaluates a student's eligibility for
 
 **Main Features**
 
-- Accepts student information from the user.
+- Accepts student information.
 - Validates marks and attendance between 0 and 100.
-- Ensures monthly family income is not negative.
-- Checks all scholarship eligibility conditions.
-- Displays specific reasons when a student is not eligible.
-- Generates a complete scholarship evaluation report.
+- Rejects negative monthly income.
+- Checks all three eligibility conditions.
+- Identifies individual reasons for ineligibility.
+- Assigns Full or Partial Scholarship to eligible students.
+- Displays a complete scholarship evaluation report.
 
 ### Task 2: Smart Pharmacy Inventory and Sales System
 
-The Smart Pharmacy Inventory and Sales System manages medicine sales and monitors remaining inventory.
+This program manages medicine sales and monitors pharmacy inventory.
 
 **Main Features**
 
 - Processes multiple medicines using a `for` loop.
 - Accepts medicine name, available stock, unit price, and quantity sold.
-- Validates medicine stock, price, and sales quantity.
-- Prevents selling more medicines than available stock.
-- Calculates individual medicine sale amounts.
-- Calculates remaining stock after each sale.
-- Displays a low-stock warning when remaining stock is below 10.
-- Calculates total daily revenue using an accumulator.
+- Validates stock, price, and sales quantity.
+- Prevents sales exceeding available stock.
+- Calculates individual sales amounts.
+- Calculates remaining medicine stock.
+- Displays low-stock warnings when remaining stock is below 10.
+- Calculates total revenue using an accumulator.
 - Counts medicines requiring restocking.
-- Generates a final pharmacy sales report.
+- Displays a final pharmacy report.
 
 ## 3. Python Concepts Used
 
-The following Python concepts are used in the project:
-
 - Variables and constants
-- `input()` and `print()` functions
-- `if`, `elif`, and `else` statements
+- Input and output functions
+- Conditional statements (`if`, `elif`, `else`)
 - `for` loops and `range()`
 - Input validation
-- `try` and `except` exception handling
+- Exception handling (`try` and `except`)
 - Lists
 - Arithmetic operators
-- Counters
-- Accumulators
+- Counters and accumulators
 - Type conversion
 - `continue` statement
 
@@ -87,7 +85,7 @@ python-conditions-loops-assessment/
 |-- README.md
 ```
 
-Each Python file represents a separate assessment task, while the README file provides project documentation, execution instructions, and testing details.
+Each Python file contains one independent assessment task. The README file documents the project, execution instructions, sample outputs, and test scenarios.
 
 ## 5. Requirements and Execution
 
@@ -96,20 +94,20 @@ Each Python file represents a separate assessment task, while the README file pr
 - Python 3.11 or above
 - Visual Studio Code (recommended)
 
-**Steps to Run**
+**Execution Steps**
 
-1. Download or clone the project repository.
+1. Download or clone the GitHub repository.
 2. Open the project folder in Visual Studio Code.
 3. Open the integrated terminal.
-4. Run the required Python program.
+4. Execute the required program.
 
-**Run Task 1:**
+**Run Task 1**
 
 ```bash
 python student_scholarship_system.py
 ```
 
-**Run Task 2:**
+**Run Task 2**
 
 ```bash
 python pharmacy_inventory_system.py
@@ -168,20 +166,23 @@ Total Revenue: Rs. 800.0
 Medicines Needing Restock: 1
 ```
 
-**Calculation**
+**Sales Calculation**
 
-- Panadol: 15 × 20 = Rs. 300
-- Calpol: 5 × 100 = Rs. 500
-- Total Revenue: Rs. 800
-- Calpol Remaining Stock: 7 (Low Stock)
+| Medicine | Calculation | Sale Amount |
+|---|---:|---:|
+| Panadol | 15 × 20 | Rs. 300 |
+| Calpol | 5 × 100 | Rs. 500 |
+| **Total** | | **Rs. 800** |
+
+Calpol has 7 units remaining, so it requires restocking.
 
 ## 7. Unit Testing and Test Cases
 
-Both programs are designed to handle normal inputs, boundary values, and invalid inputs.
+The following test plan covers normal inputs, boundary conditions, eligibility decisions, invalid values, stock calculations, and revenue calculations.
 
-### Task 1: Scholarship System Test Cases
+### Task 1: Student Scholarship Eligibility System — 10 Test Cases
 
-| Test | Marks | Attendance | Income | Expected Result |
+| Test | Marks | Attendance | Income (Rs.) | Expected Result |
 |---|---:|---:|---:|---|
 | 1 | 95 | 90 | 40000 | Full Scholarship |
 | 2 | 85 | 90 | 45000 | Partial Scholarship |
@@ -190,27 +191,37 @@ Both programs are designed to handle normal inputs, boundary values, and invalid
 | 5 | 95 | 90 | 60000 | Not Eligible: Income |
 | 6 | 75 | 80 | 60000 | Not Eligible: All Three Conditions |
 | 7 | 80 | 85 | 50000 | Partial Scholarship |
+| 8 | 90 | 85 | 50000 | Full Scholarship |
+| 9 | 100 | 100 | 0 | Full Scholarship |
+| 10 | 79 | 84 | 50001 | Not Eligible: All Three Conditions |
 
-### Task 2: Pharmacy System Test Cases
+### Task 2: Smart Pharmacy Inventory and Sales System — 10 Test Cases
 
-| Test | Stock | Price | Quantity Sold | Expected Result |
+| Test | Stock | Price (Rs.) | Quantity Sold | Expected Result |
 |---|---:|---:|---:|---|
-| 8 | 50 | 20 | 15 | Sale Rs. 300, Remaining Stock 35 |
-| 9 | 12 | 100 | 5 | Sale Rs. 500, Low Stock Warning |
-| 10 | 20 | 10 | 25 | Invalid Sale Rejected |
+| 1 | 50 | 20 | 15 | Sale Rs. 300, Remaining Stock 35 |
+| 2 | 12 | 100 | 5 | Sale Rs. 500, Low Stock Warning |
+| 3 | 5 | 50 | 5 | Sale Rs. 250, Remaining Stock 0, Low Stock |
+| 4 | 20 | 10 | 25 | Invalid Sale Rejected |
+| 5 | 30 | 10 | 0 | Sale Rs. 0, Remaining Stock 30 |
+| 6 | 10 | 25 | 10 | Sale Rs. 250, Remaining Stock 0 |
+| 7 | 9 | 15 | 0 | Low Stock Warning |
+| 8 | 100 | 5 | 40 | Sale Rs. 200, Remaining Stock 60 |
+| 9 | 20 | 0 | 5 | Invalid Price Rejected, if zero price is not allowed |
+| 10 | 50 | 20 | 10 | Sale Rs. 200, Remaining Stock 40 |
 
 ### Actual Test Results
 
 The following tests have already been executed successfully:
 
-| Test Case | Expected Result | Actual Result | Status |
+| Executed Test | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| Task 1 - Sample Test | Partial Scholarship | Partial Scholarship (82% marks) | Passed |
-| Task 2 - Sales Test | Sale Rs. 300, Stock 35 | Sale Rs. 300, Stock 35 | Passed |
-| Task 2 - Low Stock Test | Low Stock Warning | Low Stock Warning, Stock 7 | Passed |
-| Task 2 - Revenue Test | Total Revenue Rs. 800 | Total Revenue Rs. 800 | Passed |
+| Scholarship Sample | Partial Scholarship | Partial Scholarship | Passed |
+| Pharmacy Sales | Sale Rs. 300, Stock 35 | Sale Rs. 300, Stock 35 | Passed |
+| Pharmacy Low Stock | Low Stock Warning | Low Stock Warning, Stock 7 | Passed |
+| Pharmacy Revenue | Total Rs. 800 | Total Rs. 800 | Passed |
 
-**Testing Note:** The remaining test scenarios are included in the test plan and must be executed before their results can be marked as Passed.
+**Testing Note:** The remaining test cases are planned scenarios. Execute them using the Python programs before recording their actual results as Passed. Invalid-price and boundary tests must also match the validation rules implemented in the source code.
 
 ## 8. Author Details
 
@@ -221,8 +232,8 @@ The following tests have already been executed successfully:
 
 ## 9. Conclusion
 
-This project demonstrates the practical implementation of Python conditional statements and loops through two real-world applications.
+This project demonstrates the practical application of Python conditional statements, loops, input validation, and arithmetic operations through two real-world applications.
 
-The Student Scholarship Eligibility System evaluates student scholarship eligibility using multiple conditions, while the Smart Pharmacy Inventory and Sales System processes medicine sales, calculates revenue, and monitors inventory levels.
+The Student Scholarship Eligibility System evaluates scholarship eligibility using multiple conditions, while the Smart Pharmacy Inventory and Sales System processes medicine sales, calculates revenue, and monitors inventory levels.
 
-Both programs are developed as separate Python applications using Python 3.11. The project demonstrates fundamental programming concepts, input validation, logical decision-making, and practical problem-solving.
+Both programs are developed as separate Python applications using Python 3.11. The project provides practical experience in logical decision-making, validation, iteration, and problem-solving.
